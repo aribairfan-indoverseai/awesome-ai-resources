@@ -110,6 +110,8 @@
 
 ---
 
+
+- 🎓 **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** — Open-source reference implementation for AI whiteboard explanations and model evaluation; recorded lessons replay freely, while new generation requires API keys.
 ## 🤝 Contributing
 
 Contributions are welcome! Please read the [Contributing Guidelines](CONTRIBUTING.md) first.
